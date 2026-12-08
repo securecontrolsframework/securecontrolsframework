@@ -1,4 +1,4 @@
-The Secure Controls Framework (SCF) is a meta-framework (framework of frameworks) that maps to over 100 cybersecurity and privacy-related laws, regulations and industry frameworks.
+The Secure Controls Framework (SCF) is a meta-framework (framework of frameworks) that maps to over 200 cybersecurity and privacy-related laws, regulations and industry frameworks.
 
 The SCF is free via Creative Commons licensing. What makes the SCF unique from other frameworks includes:
 - Maturity model criteria (based on SSE-CMM)
