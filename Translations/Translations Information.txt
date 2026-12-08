@@ -1,0 +1,11 @@
+These documents are translated from the official English versions using machine translation (software, including artificial intelligence). It is provided for convenience only.
+
+Machine translation can contain errors. Words, meanings and technical terms may be translated incorrectly.
+
+The English version is the only official version. A link to it is on the first page of this document.
+
+If this translation and the English version are different, the English version applies.
+
+You are responsible for checking this translation against the official English version before you use it or rely on it.
+
+Secure Controls Framework Council, LLC (SCF Council) does not guarantee that this translation is accurate or complete.
